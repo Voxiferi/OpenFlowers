@@ -1,0 +1,26 @@
+# OpenFlowers v0.5rc1 Official Test Vectors
+#
+# Copyright © 2026 Voxiferi Inc
+# https://voxiferi.com
+# Author: Dick Morrell
+# Email: cloudguy@linux.com
+#
+# MIT Licence
+#
+# For Christopher, William and Kate, without whom....
+#
+# IMPORTANT RELEASE STATUS:
+# This is a release candidate for cryptographic audit, independent
+# re‑implementation, and offline parallel testing ONLY.
+# It must NOT be used for live production secret establishment.
+#
+# The full, complete, independently reviewed official test vectors
+# will be finalised once the worldwide community has had sufficient
+# time to examine the skeleton, the API, the reserved domain‑separation
+# label, and the mathematical definition.
+#
+# Once published, these test vectors will allow completely separate
+# engineering teams, working in completely different languages, on
+# completely different operating systems, to confirm that their
+# independent re‑implementation produces exactly the same output
+# as every other compliant OpenFlowers implementation.
